@@ -11,5 +11,5 @@ it("App Router: Works with Server Components", () => {
 
 it("Demo test fail", () => {
   render(<Page />);
-  expect(screen.getByText("ABCD")).toBeInTheDocument();
+  expect(screen.getByText("App Router ABCD")).toBeInTheDocument();
 });
